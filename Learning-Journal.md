@@ -33,8 +33,10 @@ Notes:
 that still contains the scaffolding
   - when i refactored the Suit thing, i had everything in the air...had to fix 3 classes at once. when he did it, he added a constructor
     to Suit and used it in Card, that allowed him to only have to change the Card class. eventually that might go away and come to
-    what i had, but say there was 20 classes involved...i'd be toast while he could still compile, test, ship, etc.
+    what i had, but say there was 20 classes involved...i'd be toast while he could still compile, test, ship, etc. he was able
+    to stop at any time, whereas i had to finish all the things.
 - Code smell: Feature envy. asking an object for information and doing calculations with it when it probably belongs in the class
-- 
+- touched on class responsibilities, collaborators, and where to put business logic. we usually want to put the data and the
+  behaviour in the same class, so that your business logic isn't scattered.
 
 
