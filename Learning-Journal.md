@@ -1,3 +1,4 @@
+# Day 1
 ### General Notes
 - Martin Fowler's Refactoring book, highly recommended. Domain-driven Design, another one.
 - interesting concept: "refactor until new code goes in cleanly", i.e. there's an end in sight. don't just refactor for a dedicated period of time because you could do that forever. with this specific goal in mind you know when to stop. you don't need to waste time refactoring code that you're never going to modify anyhow.
@@ -15,4 +16,25 @@
 
 ### [Lab 1](https://github.com/tedyoung/mycmt1-blackjack-am-200927)
 - Download and look at Card, Deck, Game classes. Identify "long methods" and explain why they are long.
-- Lab 2: refactor the Game class in above, using "Extract Method" technique. 
+- Lab 2: refactor the Game class in above, using "Extract Method" technique.
+
+
+***
+
+# Day 2
+Notes:
+- Code smell: Primitive Obsession (over-using primitive types to represent your problem domain concepts)
+- represent your constraints with TYPES!
+  - `int stock` doesn't explain what the limits are (can it be negative? over 100000?)
+  - stringly typed code haha
+- provide meaningful names with a Value Object (i.e. account numbers, zip codes, coordinates, datetime, etc)
+- Lab 3: create a Suit enum and replace the string usage in the Card class
+- you might put in some scaffolding that's only there to keep your tests green that you'll delete later when you get to your final refactoring goal. but this is a good idea because you might not finish your goal in one go, so you could actually ship a release
+that still contains the scaffolding
+  - when i refactored the Suit thing, i had everything in the air...had to fix 3 classes at once. when he did it, he added a constructor
+    to Suit and used it in Card, that allowed him to only have to change the Card class. eventually that might go away and come to
+    what i had, but say there was 20 classes involved...i'd be toast while he could still compile, test, ship, etc.
+- Code smell: Feature envy. asking an object for information and doing calculations with it when it probably belongs in the class
+- 
+
+
