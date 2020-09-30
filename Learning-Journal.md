@@ -37,4 +37,12 @@ that still contains the scaffolding
 - touched on class responsibilities, collaborators, and where to put business logic. we usually want to put the data and the
   behaviour in the same class, so that your business logic isn't scattered.
 
+***
 
+# Day 3
+Notes:
+- don't test private methods (i.e. they should be indirectly tested through the public method tests)
+- when you extract a class out of another, usually the private implementation details become part of the public API of this new smaller class so then you'll have to cover this in tests
+- Refactorings: Encapsulate Collection and Extract Class. we touched on Extract Class yesterday with the Value Objects
+- Lab: refactor out a Hand class from the blackjack game
+- pretty light day. mostly went over IntelliJ's automated refactorings. they're super useful. mostly covered extract method, extract parameter, and move instance method.
