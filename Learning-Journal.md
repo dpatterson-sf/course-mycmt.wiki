@@ -58,3 +58,5 @@ Notes:
 - when you write a failing test, confirming that it fails as you'd expect is a good exercise in understanding your code
 - TDD code tends to be smaller and simpler, since you don't tend to preemptively code around a bunch of edge cases that may not apply, etc. not sure if i 100% agree with this...but i like the sentiment
 - TDD: we'll get there. if there's a test that says it needs to be done, we'll get it green. but you won't get any more than that.
+- Lab: add `bet(int)` method to wallet
+- long day...doing TDD on these contrived examples doesn't feel super enlightening
