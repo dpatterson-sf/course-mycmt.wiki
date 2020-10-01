@@ -46,3 +46,9 @@ Notes:
 - Refactorings: Encapsulate Collection and Extract Class. we touched on Extract Class yesterday with the Value Objects
 - Lab: refactor out a Hand class from the blackjack game
 - pretty light day. mostly went over IntelliJ's automated refactorings. they're super useful. mostly covered extract method, extract parameter, and move instance method.
+
+***
+
+# Day 4
+Notes:
+- 
