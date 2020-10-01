@@ -51,4 +51,7 @@ Notes:
 
 # Day 4
 Notes:
+- "always be naming things"
+- dummy/stub/fake/spy/mock -- spies and mocks are more about behaviour, dummy/stub/fake are more state-based. sometimes mocks can be and anti-pattern, and can hide a complexity problem. i.e. if you have to mock something because its interface has 17 methods and you only need 2, then maybe that's a design problem. but with the mocks in place, you might not be incentivized to fix this design problem (and it would affect you in other areas other than just the tests)
+- TDD: one of the most important parts of the process is figuring out how you're going to validate that your new feature works. if you just work on your feature without having that in mind, it's probably going to be hard to jam in a test after the fact.
 - 
