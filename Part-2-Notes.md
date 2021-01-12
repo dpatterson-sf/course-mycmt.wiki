@@ -7,3 +7,10 @@
   - made these methods static
   - now they can me moved to an appropriate spot (adapter class in our case)
 - that's all I can think of at the moment
+
+# Day 2
+- not part of the course, but we're talking about "what is the service layer?"
+  - i.e. a service for a bank program might do something like transfer money from one account to another
+  - the accounts would be in the core domain, but this matching deposit/withdraw amounts might be something external
+  - that wouldn't live in an adapter though, since it's still something that the core code should provide...I didn't quite sum this up exactly, but I think you get the point
+- work on the Game class. it's kinda a mini state machine, so fits the passive core domain model well
