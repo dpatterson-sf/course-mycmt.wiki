@@ -21,3 +21,7 @@
   - i.e. Game has a deck, and hands. do we want to be able to sub in hands? sub in a deck? who owns the lifecycle of the collaborators?
   - we went with subbing in the deck -- injected it as a dependency of Game
 - when it's unclear where to put your new behaviour -- maybe there's room for a design improvement
+
+# Day 3
+- adapters should not hold onto domain objects with mutable state. state should (usually, maybe always) be held in the service
+- we're going to skip that for now because we don't want to go through the whole service implementation right now
