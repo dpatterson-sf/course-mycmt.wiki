@@ -14,3 +14,10 @@
   - the accounts would be in the core domain, but this matching deposit/withdraw amounts might be something external
   - that wouldn't live in an adapter though, since it's still something that the core code should provide...I didn't quite sum this up exactly, but I think you get the point
 - work on the Game class. it's kinda a mini state machine, so fits the passive core domain model well
+- 1 take-away from hex arch: all I/O goes in an adapter!
+  - this hugely simplifies the domain code, but also makes it more testable
+  - i.e. your tests can now drive the I/O
+- thinking about collaborators:
+  - i.e. Game has a deck, and hands. do we want to be able to sub in hands? sub in a deck? who owns the lifecycle of the collaborators?
+  - we went with subbing in the deck -- injected it as a dependency of Game
+- when it's unclear where to put your new behaviour -- maybe there's room for a design improvement
