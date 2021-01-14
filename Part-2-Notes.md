@@ -25,3 +25,6 @@
 # Day 3
 - adapters should not hold onto domain objects with mutable state. state should (usually, maybe always) be held in the service
 - we're going to skip that for now because we don't want to go through the whole service implementation right now
+- questions:
+  - is there an issue with having to hand-pick all the dependencies in these tests? controller needs a game, game needs a deck, deck needs cards
+  - /comment: springboot seems a bit string obsessed!
